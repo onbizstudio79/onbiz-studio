@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>온비즈 스튜디오 | 소상공인 1페이지 홈페이지·지도·블로그·쇼츠 제작</title>
-<meta name="description" content="소상공인 매장의 1페이지 홈페이지(12.9만 원부터), 네이버 지도·블로그 세팅, 홍보 쇼츠·릴스를 한 곳에서 제작합니다. 상담·견적 무료, 세금계산서 발행, 크몽 안전결제.">
+<meta name="description" content="소상공인 매장의 1페이지 홈페이지(12.9만 원부터), 네이버 지도·블로그 세팅, 홍보 쇼츠·릴스를 한 곳에서 제작합니다. 충남·전북 주간 신규 개업 브리핑(매주 월요일 아침·월 19,000원~)도 발송합니다.">
 <meta name="theme-color" content="#0E1B33">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hyeonjanghub.github.io/onbiz-studio/">
@@ -304,6 +304,45 @@ h1,h2,h3,p{margin:0}
 .price-note span{display:inline-flex;align-items:center;gap:8px}
 .price-note span::before{content:"·";color:var(--cobalt);font-weight:700}
 
+/* ---------- briefing ---------- */
+.briefing{padding:0 0 96px;scroll-margin-top:86px}
+.brief-card{
+  display:grid;grid-template-columns:1.25fr .75fr;
+  background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;
+  box-shadow:var(--shadow-m);
+}
+.brief-main{padding:40px 42px 38px}
+.brief-main .eyebrow{color:var(--gold)}
+.brief-main .eyebrow::before{background:currentColor}
+.brief-main h2{margin-top:14px;font-size:clamp(1.5rem,2.5vw,2.05rem);word-break:keep-all}
+.brief-main p{margin-top:14px;font-size:15.5px;color:var(--muted);line-height:1.78;word-break:keep-all}
+.brief-main p b{color:var(--navy);font-weight:600}
+.brief-basis{margin-top:22px !important;font-size:12.5px !important;font-weight:600;letter-spacing:.04em;color:var(--muted-2) !important}
+.brief-stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.brief-stat{
+  flex:1 1 130px;background:var(--ivory);border:1px solid var(--line);border-radius:12px;
+  padding:13px 16px 14px;
+}
+.brief-stat span{display:block;font-size:12px;color:var(--muted-2);letter-spacing:.02em}
+.brief-stat b{display:block;margin-top:3px;font-size:20px;font-weight:700;letter-spacing:-0.03em;font-variant-numeric:tabular-nums}
+.brief-stat b small{font-size:12.5px;font-weight:600;margin-left:2px;color:var(--muted)}
+.brief-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:22px}
+.brief-actions .btn{padding:13px 22px;font-size:14.5px}
+.brief-src{font-size:12px;color:var(--muted-2);line-height:1.6;word-break:keep-all}
+.brief-facts{
+  list-style:none;margin:0;padding:38px 36px;
+  background:linear-gradient(180deg,#101F3C 0%,#0E1B33 100%);color:#fff;
+  display:flex;flex-direction:column;justify-content:center;gap:20px;
+}
+.brief-facts li{padding-left:18px;position:relative}
+.brief-facts li::before{
+  content:"";position:absolute;left:0;top:7px;width:9px;height:5px;
+  border-left:1.6px solid #7FA0FF;border-bottom:1.6px solid #7FA0FF;
+  transform:rotate(-45deg);
+}
+.brief-facts b{display:block;font-size:15.5px;font-weight:700;letter-spacing:-0.02em;word-break:keep-all}
+.brief-facts span{display:block;margin-top:3px;font-size:12.5px;color:#93A2BD;line-height:1.6;word-break:keep-all}
+
 /* ---------- process ---------- */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:46px;border-top:1px solid var(--line-strong)}
 .step{padding:28px 26px 30px 0;border-right:1px solid var(--line);position:relative}
@@ -406,6 +445,8 @@ h1,h2,h3,p{margin:0}
   .needs{grid-template-columns:1fr;gap:14px}
   .needs .need{display:grid;grid-template-columns:auto 1fr;gap:0 18px;align-items:start;padding:24px 22px}
   .needs .need .num{grid-row:1/3;margin:2px 0 0;font-size:12px}
+  .brief-card{grid-template-columns:1fr}
+  .brief-facts{padding:28px 34px;gap:16px}
   .steps{grid-template-columns:1fr 1fr}
   .step{border-right:0;border-bottom:1px solid var(--line);padding:24px 20px 26px 0}
   .step + .step{padding-left:0}
@@ -443,6 +484,9 @@ h1,h2,h3,p{margin:0}
   .step:nth-child(2n){padding-left:0;border-left:0}
   .step:last-child{border-bottom:0}
   .prep{grid-template-columns:1fr}
+  .briefing{padding:0 0 64px}
+  .brief-main{padding:30px 22px 28px}
+  .brief-facts{padding:26px 24px}
   .contact{padding:70px 0 74px}
   .contact-actions{flex-direction:column}
   .sec{padding:64px 0}
@@ -460,6 +504,7 @@ h1,h2,h3,p{margin:0}
       <span class="brand-txt"><b>온비즈 스튜디오</b><span>ONBIZ STUDIO</span></span>
     </a>
     <nav class="nav" aria-label="주요 메뉴">
+      <a href="#briefing">주간 브리핑</a>
       <a href="#portfolio">포트폴리오</a>
       <a href="#pricing">서비스·가격</a>
       <a href="#process">진행 순서</a>
@@ -483,7 +528,7 @@ h1,h2,h3,p{margin:0}
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="https://kmong.com/gig/888788" target="_blank" rel="noopener">크몽 안전결제 바로가기 <span class="arw" aria-hidden="true">→</span></a>
-          <a class="btn btn-ghost" href="mailto:speedmt2026@naver.com?subject=%5B%EC%98%A8%EB%B9%84%EC%A6%88%20%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%5D%20%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%20%EC%A0%9C%EC%9E%91%20%EB%AC%B8%EC%9D%98">이메일 무료 상담</a>
+          <a class="btn btn-ghost" href="mailto:onbizstudio79@gmail.com?subject=%5B%EC%98%A8%EB%B9%84%EC%A6%88%20%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%5D%20%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%20%EC%A0%9C%EC%9E%91%20%EB%AC%B8%EC%9D%98">이메일 무료 상담</a>
         </div>
         <div class="hero-facts">
           <span>상담·견적 무료</span>
@@ -494,7 +539,7 @@ h1,h2,h3,p{margin:0}
 
       <div class="hero-visual">
         <figure class="shot">
-          <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><em>onbiz-studio.example / suyu-wellness</em></div>
+          <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><em>hyeonjanghub.github.io/onbiz-studio / suyu-wellness</em></div>
           <img src="assets/sample2-cover.jpg" alt="수유 웰니스 요가 1페이지 홈페이지 예시 시안" width="900" height="1200" fetchpriority="high">
         </figure>
         <div class="shot-badge">
@@ -502,6 +547,33 @@ h1,h2,h3,p{margin:0}
           <span>129,000원부터 · 3~5일</span>
         </div>
         <p class="shot-cap">예시 시안 — 수유 웰니스 요가</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRIEFING -->
+  <section class="briefing" id="briefing">
+    <div class="wrap">
+      <div class="brief-card rv">
+        <div class="brief-main">
+          <span class="eyebrow">Weekly briefing</span>
+          <h2 class="serif">충남·전북 주간 신규 개업 브리핑</h2>
+          <p>매주 월요일 아침, 지난주에 충남·전북에서 새로 인허가 난 <b>일반음식점·휴게음식점·제과점·미용업</b>만 뽑아 표로 보내드립니다. 개업 직후가 영업 적기인 세무·회계, POS·카드단말기, 간판·옥외광고, 식자재·청소·방역 쪽에서 쓰는 명단입니다.</p>
+          <p class="brief-basis">2026년 12월 기준 신규 인허가</p>
+          <div class="brief-stats">
+            <div class="brief-stat"><span>충남 · 15개 시·군</span><b>300<small>건</small></b></div>
+            <div class="brief-stat"><span>전북 · 14개 시·군</span><b>195<small>건</small></b></div>
+          </div>
+          <div class="brief-actions">
+            <a class="btn btn-primary" href="mailto:onbizstudio79@gmail.com?subject=%5B%EC%98%A8%EB%B9%84%EC%A6%88%20%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%5D%20%EC%A3%BC%EA%B0%84%20%EC%8B%A0%EA%B7%9C%20%EA%B0%9C%EC%97%85%20%EB%B8%8C%EB%A6%AC%ED%95%91%20%EC%83%98%ED%94%8C%20%EC%9A%94%EC%B2%AD">브리핑 샘플 요청하기 <span class="arw" aria-hidden="true">→</span></a>
+            <span class="brief-src">출처: 행정안전부 지방행정 인허가 데이터</span>
+          </div>
+        </div>
+        <ul class="brief-facts">
+          <li><b>매주 월요일 아침 발송</b><span>지난주에 새로 허가 난 곳만 추려 표로 정리</span></li>
+          <li><b>월 19,000원~</b><span>라이트 19,000 · 스탠다드 29,000 · 프로 39,000원 (월)</span></li>
+          <li><b>대표자명·전화번호·이메일 0건</b><span>시·군·업종·상호명·도로명주소·인허가일·영업상태만 수록</span></li>
+        </ul>
       </div>
     </div>
   </section>
@@ -643,7 +715,7 @@ h1,h2,h3,p{margin:0}
             <li>매장 사진 보정</li>
           </ul>
           <div class="price-cta-sm">
-            <a class="btn" href="mailto:speedmt2026@naver.com?subject=%5B%EC%98%A8%EB%B9%84%EC%A6%88%20%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%5D%20%EC%A7%80%EB%8F%84%C2%B7%EB%B8%94%EB%A1%9C%EA%B7%B8%20%EC%84%B8%ED%8C%85%20%EB%AC%B8%EC%9D%98">이메일로 상담하기</a>
+            <a class="btn" href="mailto:onbizstudio79@gmail.com?subject=%5B%EC%98%A8%EB%B9%84%EC%A6%88%20%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%5D%20%EC%A7%80%EB%8F%84%C2%B7%EB%B8%94%EB%A1%9C%EA%B7%B8%20%EC%84%B8%ED%8C%85%20%EB%AC%B8%EC%9D%98">이메일로 상담하기</a>
           </div>
         </article>
 
@@ -744,9 +816,9 @@ h1,h2,h3,p{margin:0}
       <p class="lead">상담과 견적은 무료입니다. 지금 매장에 무엇이 필요한지, 어디서부터 시작하면 좋을지 먼저 알려드립니다.</p>
       <div class="contact-actions">
         <a class="btn btn-primary" href="https://kmong.com/gig/888788" target="_blank" rel="noopener">크몽 안전결제 바로가기 <span class="arw" aria-hidden="true">→</span></a>
-        <a class="btn btn-ghost" href="mailto:speedmt2026@naver.com?subject=%5B%EC%98%A8%EB%B9%84%EC%A6%88%20%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%5D%20%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%20%EC%A0%9C%EC%9E%91%20%EB%AC%B8%EC%9D%98">이메일로 문의하기</a>
+        <a class="btn btn-ghost" href="mailto:onbizstudio79@gmail.com?subject=%5B%EC%98%A8%EB%B9%84%EC%A6%88%20%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%5D%20%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%20%EC%A0%9C%EC%9E%91%20%EB%AC%B8%EC%9D%98">이메일로 문의하기</a>
       </div>
-      <p class="contact-mail">문의 메일 <a href="mailto:speedmt2026@naver.com">speedmt2026@naver.com</a></p>
+      <p class="contact-mail">문의 메일 <a href="mailto:onbizstudio79@gmail.com">onbizstudio79@gmail.com</a></p>
     </div>
   </section>
 
@@ -760,7 +832,7 @@ h1,h2,h3,p{margin:0}
     </div>
     <div class="foot-lines">
       온비즈 스튜디오 | 소상공인 홈페이지·지도·블로그·쇼츠 제작<br>
-      문의 <a href="mailto:speedmt2026@naver.com">speedmt2026@naver.com</a> | <a href="https://kmong.com/gig/888788" target="_blank" rel="noopener">크몽 안전결제</a>
+      문의 <a href="mailto:onbizstudio79@gmail.com">onbizstudio79@gmail.com</a> | <a href="https://kmong.com/gig/888788" target="_blank" rel="noopener">크몽 안전결제</a>
     </div>
   </div>
   <div class="foot-legal">
@@ -851,8 +923,8 @@ h1,h2,h3,p{margin:0}
   "@type":"ProfessionalService",
   "name":"온비즈 스튜디오",
   "alternateName":"ONBIZ STUDIO",
-  "description":"소상공인 매장의 1페이지 홈페이지, 네이버 지도·블로그 세팅, 홍보 쇼츠·릴스 제작",
-  "email":"speedmt2026@naver.com",
+  "description":"소상공인 매장의 1페이지 홈페이지, 네이버 지도·블로그 세팅, 홍보 쇼츠·릴스 제작, 충남·전북 주간 신규 개업 브리핑",
+  "email":"onbizstudio79@gmail.com",
   "areaServed":"KR",
   "priceRange":"39,000원 ~ 690,000원",
   "sameAs":["https://kmong.com/gig/888788"]
