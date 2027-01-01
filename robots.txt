@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hyeonjanghub.github.io/onbiz-studio/sitemap.xml
+Sitemap: https://onbizstudio79.github.io/onbiz-studio/sitemap.xml
